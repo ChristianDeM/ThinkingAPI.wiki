@@ -1,5 +1,6 @@
-Welcome to the ThinkingAPI wiki!
+Hola y bienvenido a ThinkingAPI wiki!
 
+Info 
 
 [NPM](https://www.npmjs.com/package/npm)
 <br>
